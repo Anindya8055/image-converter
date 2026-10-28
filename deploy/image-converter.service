@@ -1,0 +1,23 @@
+[Unit]
+Description=Image Converter (gunicorn)
+After=network.target
+
+[Service]
+Type=simple
+User=imageconverter
+Group=imageconverter
+WorkingDirectory=/var/www/image-converter
+EnvironmentFile=/var/www/image-converter/.env
+Environment=PORT=8000
+ExecStart=/var/www/image-converter/venv/bin/gunicorn --config gunicorn.conf.py wsgi:app
+Restart=on-failure
+RestartSec=5
+
+# Hardening
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=full
+ProtectHome=true
+
+[Install]
+WantedBy=multi-user.target
