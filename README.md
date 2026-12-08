@@ -1,5 +1,8 @@
 # Image Converter
 
+![Image Converter](docs/cover.jpg)
+
+
 A fast, secure, self-hosted image/PDF conversion tool built with Flask and vanilla JS.
 Supports drag-and-drop batch upload, live preview, format conversion, per-file rename,
 progress polling, and single/ZIP download.
