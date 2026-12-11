@@ -7,6 +7,16 @@ A fast, secure, self-hosted image/PDF conversion tool built with Flask and vanil
 Supports drag-and-drop batch upload, live preview, format conversion, per-file rename,
 progress polling, and single/ZIP download.
 
+## Screenshots
+
+**Drop images or PDFs**
+
+![Drop images or PDFs](docs/screenshots/upload.jpg)
+
+**Converted JPG to PNG, ready to download**
+
+![Converted JPG to PNG, ready to download](docs/screenshots/result.jpg)
+
 ## Stack
 
 Python 3.12+, Flask, Pillow, PyMuPDF, img2pdf, reportlab, vanilla HTML/CSS/ES6 (no
